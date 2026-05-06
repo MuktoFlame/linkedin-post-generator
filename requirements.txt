@@ -1,0 +1,27 @@
+# =====================================================================
+# Dependencies for the AI-Powered LinkedIn Post Generator
+# Loose lower-bound pins are used so pip can pick a mutually compatible
+# set of versions for your Python interpreter (3.10+).
+# =====================================================================
+
+# Core LangChain stack (0.3.x line)
+langchain>=0.3.27,<0.4
+langchain-core>=0.3.78,<0.4
+langchain-openai>=0.3.0,<0.4
+langchain-groq>=0.3.0,<0.4
+langgraph>=0.6.0,<0.7
+
+# LLM provider SDKs (you only need the one you'll use)
+openai>=1.50.0,<2.0
+groq>=0.20.0,<1.0
+
+# Utilities
+python-dotenv>=1.0.0,<2.0
+pydantic>=2.7.0,<3.0
+
+# Optional UI for live demo
+streamlit>=1.40.0,<2.0
+
+# Notebook support
+ipykernel>=6.29.0,<7.0
+jupyter>=1.1.0,<2.0
